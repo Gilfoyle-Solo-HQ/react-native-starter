@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "react-native-starter",
+    "slug": "react-native-starter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "myapp",
+    "platforms": ["ios"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.solohq.starter"
+    },
+    "plugins": ["expo-router"]
+  }
+}
